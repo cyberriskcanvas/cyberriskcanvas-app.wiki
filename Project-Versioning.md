@@ -19,13 +19,13 @@ Project (e.g., "Edge Gateway Pro")
 
 ```mermaid
 stateDiagram-v2
-    [*] --> ActiveVersion: Create Project (v1 Active)
-    ActiveVersion --> ActiveVersion: Edit Canvas (TARA)
-    ActiveVersion --> ActiveVersion: Upload & Triage SBOM
-    ActiveVersion --> ActiveVersion: Attach Evidence & Measures
+    [*] --> ActiveVersion: Create Project
+    ActiveVersion --> ActiveVersion: Edit Canvas TARA
+    ActiveVersion --> ActiveVersion: Upload and Triage SBOM
+    ActiveVersion --> ActiveVersion: Attach Evidence and Controls
     
-    ActiveVersion --> FrozenVersion: Freeze Version (e.g. "Release 1.0")
-    FrozenVersion --> NextActiveVersion: Auto-generate v(n+1) Active
+    ActiveVersion --> FrozenVersion: Freeze Version
+    FrozenVersion --> NextActiveVersion: Auto-generate Active vNext
     NextActiveVersion --> NextActiveVersion: Continue iterative engineering
 ```
 

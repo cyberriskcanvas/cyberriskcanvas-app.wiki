@@ -10,30 +10,30 @@ Explore the documentation sections to get started, understand core concepts, or 
 
 ```mermaid
 graph TD
-    A[CyberRisk Canvas] --> B[Threat Modeling & TARA]
-    A --> C[Compliance & Standards]
-    A --> D[SBOM & Vulnerability Ops]
-    A --> E[Security Advisories & VEX]
-    A --> F[Enterprise & Platform]
+    A["CyberRisk Canvas"] --> B["Threat Modeling & TARA"]
+    A --> C["Compliance & Standards"]
+    A --> D["SBOM & Vulnerability Ops"]
+    A --> E["Security Advisories & VEX"]
+    A --> F["Enterprise & Platform"]
 
-    B --> B1[Visual Canvas & STRIDE]
-    B --> B2[Risk Matrix & Treatment]
-    B --> B3[Attack Path Visualization]
+    B --> B1["Visual Canvas & STRIDE"]
+    B --> B2["Risk Matrix & Treatment"]
+    B --> B3["Attack Path Visualization"]
 
-    C --> C1[EU CRA Annex I & Conformity]
-    C --> C2[IEC 62443 Zones & SL 1-4]
-    C --> C3[NIS-2 & BSI TR-03183/85]
+    C --> C1["EU CRA Annex I & Conformity"]
+    C --> C2["IEC 62443 Zones & SL 1-4"]
+    C --> C3["NIS-2 & BSI TR-03183/85"]
 
-    D --> D1[CycloneDX & SPDX Ingestion]
-    D --> D2[OSV.dev Automated Triage]
-    D --> D3[Continuous CVE Monitoring]
+    D --> D1["CycloneDX & SPDX Ingestion"]
+    D --> D2["OSV.dev Automated Triage"]
+    D --> D3["Continuous CVE Monitoring"]
 
-    E --> E1[CSAF 2.0 Advisory Wizard]
-    E --> E2[CycloneDX VEX 1.4 Export]
+    E --> E1["CSAF 2.0 Advisory Wizard"]
+    E --> E2["CycloneDX VEX 1.4 Export"]
 
-    F --> F1[Project Versioning & Audit Snapshots]
-    F --> F2[Real-Time Collaboration & Teams]
-    F --> F3[SSO & REST API]
+    F --> F1["Project Versioning & Audit Snapshots"]
+    F --> F2["Real-Time Collaboration & Teams"]
+    F --> F3["SSO & REST API"]
 ```
 
 ---

@@ -10,15 +10,15 @@ The EU Cyber Resilience Act mandates baseline cybersecurity requirements for all
 
 ```mermaid
 graph TD
-    subgraph CRA Lifecycle Requirements
-        AnnexI[CRA Annex I Essential Requirements]
-        VulnMgmt[Vulnerability Handling & Disclosure]
-        SecDoc[Technical Documentation & SBOM]
+    subgraph CRALifecycle ["CRA Lifecycle Requirements"]
+        AnnexI["CRA Annex I Essential Requirements"]
+        VulnMgmt["Vulnerability Handling & Disclosure"]
+        SecDoc["Technical Documentation & SBOM"]
     end
 
-    AnnexI -->|Mapped in Canvas| Measures[Security Measures & Evidence]
-    VulnMgmt -->|Handled in Operations| OSV[OSV.dev Triage & VEX]
-    SecDoc -->|Auto-Generated| CSAF[CSAF 2.0 & OSCAL Export]
+    AnnexI -->|Mapped in Canvas| Measures["Security Measures & Evidence"]
+    VulnMgmt -->|Handled in Operations| OSV["OSV.dev Triage & VEX"]
+    SecDoc -->|Auto-Generated| CSAF["CSAF 2.0 & OSCAL Export"]
 ```
 
 ### Supported CRA Capabilities:

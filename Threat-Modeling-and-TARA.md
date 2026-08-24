@@ -10,17 +10,17 @@ The visual canvas is an interactive workspace where you model your system topolo
 
 ```mermaid
 graph LR
-    subgraph Enterprise Cloud Zone
-        Cloud[Cloud API Server]
+    subgraph CloudZone ["Enterprise Cloud Zone"]
+        Cloud["Cloud API Server"]
     end
 
-    subgraph Industrial Control Zone
-        GW[Edge IoT Gateway]
-        PLC[Programmable Logic Controller]
+    subgraph ControlZone ["Industrial Control Zone"]
+        GW["Edge IoT Gateway"]
+        PLC["Programmable Logic Controller"]
     end
 
-    subgraph Field Device Zone
-        Sensor[Analog Sensor / Actuator]
+    subgraph FieldZone ["Field Device Zone"]
+        Sensor["Analog Sensor / Actuator"]
     end
 
     Cloud <-->|TLS 1.3 / MQTT Conduit| GW

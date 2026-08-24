@@ -8,35 +8,35 @@ CyberRisk Canvas runs on a modular architecture built for self-hosting in securi
 
 ```mermaid
 graph TB
-    subgraph Client Layer
+    subgraph ClientLayer ["Client Layer"]
         Browser["Web Browser (React 19 / Canvas UI)"]
         CLI["CI/CD Pipeline / API Client"]
     end
 
-    subgraph CyberRisk Canvas Core
+    subgraph CoreApp ["CyberRisk Canvas Core"]
         NextApp["Next.js 16 Web Application (App Router + Server Actions)"]
         WSServer["Socket.IO Real-Time Server (Collaborative Editing)"]
         API["REST API & OpenAPI 3.1 (/api)"]
     end
 
-    subgraph Data & Storage Layer
-        Postgres[(PostgreSQL 17 Database)]
-        Redis[(Redis 7 Pub/Sub & Cache)]
-        Storage[(Document Storage Volume /data/documents)]
+    subgraph DataStorage ["Data & Storage Layer"]
+        Postgres[("PostgreSQL 17 Database")]
+        Redis[("Redis 7 Pub/Sub & Cache")]
+        Storage["Document Storage Volume (/data/documents)"]
     end
 
-    subgraph Background Services
+    subgraph BackgroundServices ["Background Services"]
         CVESidecar["CVE Scan Sidecar (Periodic OSV.dev Re-scan)"]
     end
 
-    subgraph External Services (Optional / Pro)
+    subgraph ExternalServices ["External Services (Optional / Pro)"]
         OSV["OSV.dev Vulnerability API"]
         Anthropic["Anthropic Claude API (AI Threat Modeling)"]
         IdP["SSO IdP (OIDC / Microsoft Entra ID)"]
     end
 
     Browser <-->|HTTP / HTTPS| NextApp
-    Browser <-->|WebSockets (WSS)| WSServer
+    Browser <-->|WebSockets WSS| WSServer
     CLI <-->|REST API + Bearer Token| API
 
     NextApp --> Postgres
@@ -45,8 +45,8 @@ graph TB
     NextApp --> Storage
 
     CVESidecar -->|Internal HTTP| API
-    NextApp -.->|HTTPS (SBOM Triage)| OSV
-    NextApp -.->|HTTPS (AI Suggestions)| Anthropic
+    NextApp -.->|HTTPS - SBOM Triage| OSV
+    NextApp -.->|HTTPS - AI Suggestions| Anthropic
     NextApp -.->|OIDC Flow| IdP
 ```
 

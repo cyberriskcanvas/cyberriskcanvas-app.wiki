@@ -37,9 +37,9 @@ Authorization: Bearer crc_<your-api-key>
 
 ```mermaid
 graph LR
-    subgraph CI/CD Release Job
-        Build[Build Container & Binaries]
-        GenSBOM[Generate CycloneDX SBOM]
+    subgraph CICD ["CI/CD Release Job"]
+        Build["Build Container & Binaries"]
+        GenSBOM["Generate CycloneDX SBOM"]
         Upload["POST /api/projects/{id}/sbom"]
         Freeze["POST /api/projects/{id}/versions/{vid}/freeze"]
         CSAF["GET /api/projects/{id}/csaf"]

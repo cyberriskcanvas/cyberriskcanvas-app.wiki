@@ -22,15 +22,15 @@ Teams organize users and scope access to projects:
 
 ```mermaid
 graph TD
-    subgraph Organization Structure
-        Admin[System Admin]
+    subgraph OrgStructure ["Organization Structure"]
+        Admin["System Admin"]
         ProdTeam["Product Team (e.g. Firmware Unit)"]
         RevTeam["Review Team (e.g. Corporate PSIRT / CISO)"]
     end
 
-    subgraph Projects
-        ProjA[Project: Smart Meter v2]
-        ProjB[Project: Telematics Gateway]
+    subgraph ProjectsSub ["Projects"]
+        ProjA["Project: Smart Meter v2"]
+        ProjB["Project: Telematics Gateway"]
     end
 
     Admin --> ProdTeam

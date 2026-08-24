@@ -13,18 +13,18 @@ sequenceDiagram
     autonumber
     actor User as Corporate User
     participant Browser as Web Browser
-    participant Canvas as CyberRisk Canvas (App)
-    participant IdP as Identity Provider (Keycloak / Entra ID / Okta)
+    participant Canvas as CyberRisk Canvas
+    participant IdP as Identity Provider
 
-    User->>Browser: Click "Sign in with Keycloak / Entra ID"
+    User->>Browser: Click Sign in with SSO
     Browser->>Canvas: GET /api/auth/signin
-    Canvas->>Browser: Redirect to IdP Auth URL with state & PKCE
-    Browser->>IdP: Authenticate (MFA / Corporate Creds)
-    IdP-->>Browser: Redirect to /api/auth/callback with Auth Code
+    Canvas->>Browser: Redirect to IdP Auth URL with state and PKCE
+    Browser->>IdP: Authenticate MFA and Corporate Credentials
+    IdP-->>Browser: Redirect to callback URL with Auth Code
     Browser->>Canvas: Exchange Code for ID Token
-    Canvas->>IdP: Validate Token & Fetch User Profile (Email, Name)
-    Canvas->>Canvas: Just-In-Time Provisioning (Lookup/Create User)
-    Canvas-->>Browser: Set Encrypted Session Cookie & Login
+    Canvas->>IdP: Validate Token and Fetch User Profile
+    Canvas->>Canvas: Just-In-Time Provisioning
+    Canvas-->>Browser: Set Encrypted Session Cookie and Login
 ```
 
 ---

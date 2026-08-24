@@ -10,18 +10,18 @@ The EU Cyber Resilience Act (CRA) and current product security standards mandate
 
 ```mermaid
 graph LR
-    subgraph CyberRisk Canvas
-        Triage[Vulnerability Triage & VEX Status]
-        Profile[CSAF Publisher Profile]
-        Wizard[CSAF Advisory Wizard]
+    subgraph CRCCore ["CyberRisk Canvas"]
+        Triage["Vulnerability Triage & VEX Status"]
+        Profile["CSAF Publisher Profile"]
+        Wizard["CSAF Advisory Wizard"]
     end
 
-    subgraph Standardized Output
+    subgraph StdOutput ["Standardized Output"]
         CSAFDoc["CSAF 2.0 JSON Advisory (oasis-open)"]
         VEXDoc["CycloneDX VEX 1.4 JSON"]
     end
 
-    subgraph Consumer Systems
+    subgraph ConsumerSys ["Consumer Systems"]
         SIEM["Enterprise SIEM (e.g. Microsoft Sentinel)"]
         Customer["Customer Vulnerability Management Tool"]
         BSI["BSI / ENISA CSIRT Portals"]
